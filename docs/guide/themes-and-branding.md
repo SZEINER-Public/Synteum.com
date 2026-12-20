@@ -1,0 +1,27 @@
+[Synteum documentation](../../README.md) / [Product guide](README.md)
+
+# Themes and branding
+
+Switch between the light and the dark theme, set a workspace or project theme, add the workspace logo and give projects and boards an icon.
+
+Last updated: 2026-11-28
+
+Synteum has a light and a dark theme. You can also change the look of a workspace or a project, and give it a logo and icons.
+
+## Light and dark theme
+
+The theme button on every page switches between the light and the dark theme. Synteum remembers your choice.
+
+## Workspace and project themes
+
+- In **Settings**, **Theme**, you can pick a preset or write your own CSS.
+- A workspace theme applies to all its projects. A project theme changes only that project.
+
+## Workspace logo
+
+In **Settings**, **Branding**, you set the workspace logo under **Workspace mark**. The logo also shows on displays.
+
+## Colors and icons
+
+- Colors that you pick for tags, timeframes, icons and drawings stay as you chose them in both themes. Their text stays readable.
+- Each project and board can have one of 144 icons, in a color, on a light or a black tile.

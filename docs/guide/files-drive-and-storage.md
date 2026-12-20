@@ -1,0 +1,28 @@
+[Synteum documentation](../../README.md) / [Product guide](README.md)
+
+# Files, Drive and storage
+
+How task files are stored and protected, how Google Drive keeps description images and imports, and how sharing decides who opens task files.
+
+Last updated: 2026-11-28
+
+You can attach files to tasks, keep some files in your own Google Drive, and decide who can open task files.
+
+## Task files
+
+- You can attach files to a task. Files are stored encrypted on Synteum servers, and everyone who can read the task can open them.
+- When **Protect new files with my vault** is on, your browser encrypts new files before upload. Then our servers hold only encrypted data.
+- **Settings**, **Storage** shows the space that a project uses against its limit. Each uploader and each project has a limit.
+- Text and Markdown files open in the viewer, as source or as formatted text.
+- The viewer never loads remote images and never runs content from the file.
+
+## Google Drive
+
+- When you connect your own Google account in Account settings, description images and imports go to your Google Drive.
+- Synteum never changes the sharing settings of your Google Drive.
+
+## Sharing
+
+- **Settings**, **Sharing** decides who can open task files.
+- Each level takes the access of the level above, unless it sets its own. A cap limits how open the levels below can be.
+- Synteum checks access on every download.

@@ -1,0 +1,36 @@
+[Synteum documentation](../../README.md) / [Product guide](README.md)
+
+# AI assistant and AI clients
+
+Use the AI assistant in Synteum, connect Claude or ChatGPT as an AI client, and control Claude auto-connect.
+
+Last updated: 2026-11-28
+
+Synteum works with AI in two ways. The AI assistant changes tasks inside Synteum, and AI clients such as Claude or ChatGPT connect to Synteum from outside.
+
+## AI assistant
+
+- You find the AI assistant and your Anthropic API keys in **Settings**, **AI**.
+- The assistant reads and changes tasks with your role, through your own Anthropic API key.
+- It shows every change first and changes nothing until you apply it.
+- Task text is sent to the AI provider you choose, Anthropic.
+
+## Connect Claude or ChatGPT
+
+1. Open **MCP**.
+2. If an AI client is already connected, select **Connect another AI client**.
+3. Select **Copy link** to copy the connector link.
+4. In Claude or ChatGPT, add a custom connector.
+5. Paste the link into the custom connector.
+6. Sign in with your Synteum account.
+
+- **Connected AI clients** shows your connected clients. **Recent calls** and **AI traffic** show their calls.
+- You can disconnect a client or make it read-only at any time, with **Disconnect** or **Make read-only**.
+- Cards that an AI client is working on show an **AI working** label.
+- The section [AI connector and API](../connector/README.md) has the details.
+
+## Claude auto-connect
+
+- A member can allow Claude to sign them in to one workspace without a password. It is off by default.
+- Such a session sees only that one workspace. It cannot do actions that need your password.
+- Auto-connect never creates an account or a membership.
