@@ -10,11 +10,15 @@ A workspace holds projects, and a project holds boards. The role of a member dec
 
 ## Terms
 
+![The projects of a workspace](../assets/guide/workspaces-projects-and-roles/projects.png)
+
 - **Workspace**: the top level, for a team or a company. It has its own members and settings.
 - **Project**: a group of boards inside a workspace. Each project has its own task key letters. Every workspace starts with the project General.
 - **Board**: a kanban board inside a project.
 
 ## Roles
+
+![The People tab of the settings](../assets/guide/workspaces-projects-and-roles/roles.png)
 
 - **Owner**: full control, including deleting the workspace.
 - **Admin**: manages members, settings and projects.
@@ -22,6 +26,8 @@ A workspace holds projects, and a project holds boards. The role of a member dec
 - **Guest**: reads what is shared with them.
 
 ## Inviting people
+
+![The Members screen](../assets/guide/workspaces-projects-and-roles/invite.png)
 
 - You can invite people by email, or create a join code and share it in a chat.
 - A join code works for any verified account until it expires, has no uses left, or you revoke it.
@@ -33,5 +39,7 @@ A workspace holds projects, and a project holds boards. The role of a member dec
 You can move a project or a board to another workspace from the project card or the board toolbar. A preview shows what will move before anything changes.
 
 ## Limits
+
+![The plan limits on the Profile tab](../assets/guide/workspaces-projects-and-roles/limits.png)
 
 The plan of the workspace owner sets the limits, such as the number of workspaces and seats. When you reach a limit, Synteum tells you and changes nothing.

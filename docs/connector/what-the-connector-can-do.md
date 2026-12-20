@@ -8,6 +8,8 @@ Last updated: 2026-12-15
 
 Within your role, the connector can do almost everything that you can do in the dashboard. This page lists what it can do and how it asks before an action that cannot be undone.
 
+![The tools that the AI clients used, on the MCP screen](../assets/connector/what-the-connector-can-do/tools.png)
+
 - Accounts and workspaces: list them, choose a default workspace and switch accounts.
 - Workspaces, members, invitations and join codes: create, change, invite and remove.
 - Projects, boards and columns: create, rename, move and delete. Projects can also be archived, and boards can be exported and imported.

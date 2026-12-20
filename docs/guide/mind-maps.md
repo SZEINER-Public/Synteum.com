@@ -10,6 +10,8 @@ Mind Maps is a shared whiteboard for each project.
 
 ## What you can do
 
+![The tools of the Mind Maps whiteboard](../assets/guide/mind-maps/whiteboard.png)
+
 - You can draw with the pen, shapes (including lines and arrows), text and the eraser, in layers.
 - A stylus works, with palm rejection.
 - You can add images, and place tasks of the project on the map with the import panel.
@@ -26,6 +28,8 @@ Mind Maps is a shared whiteboard for each project.
 - You can choose a light or a dark theme for the map. Synteum keeps your theme, your collapsed groups and your recent colors for you.
 
 ## Graph mode
+
+![The Map and Graph switch in the More menu, with Graph on](../assets/guide/mind-maps/graph-mode.png)
 
 - The **Map** and **Graph** switch changes the view. **Graph** shows the tag groups of the map and the links between them, such as parent, blocks and relates to.
 - A lens marks some of the tasks: the critical path, what blocks you, what slips with a task, tasks that are ready to start, overdue blockers and tasks without links.

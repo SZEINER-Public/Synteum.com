@@ -8,6 +8,8 @@ Last updated: 2026-12-13
 
 This page explains what you can see and change for each AI client, and how the connector handles your data and your sign-in.
 
+![Make read-only and Disconnect on the MCP screen](../assets/connector/connector-safety-and-control/control.png)
+
 - The **MCP** screen of the dashboard shows every connected client, with its recent calls and the AI traffic.
 - You can make a client read-only with **Make read-only**, or disconnect it with **Disconnect**.
 - The connector keeps recent calls for 24 hours.
@@ -17,6 +19,8 @@ This page explains what you can see and change for each AI client, and how the c
 - A security test of the connector found two issues. Both issues are fixed.
 
 ## Abuse protection
+
+![The limits for connected apps on the MCP screen](../assets/connector/connector-safety-and-control/abuse-protection.png)
 
 - The connector judges a signed-in client by its Synteum account, never by its network address.
 - Repeated suspicious calls first pause the client for a few minutes. Next, the client becomes read-only. At last, the client is disconnected.

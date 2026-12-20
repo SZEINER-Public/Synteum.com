@@ -10,12 +10,16 @@ A board holds lists of tasks. This page explains how boards and tasks work, and 
 
 ## Boards
 
+![The lists of a board](../assets/guide/boards-and-tasks/boards.png)
+
 - You can rename, move and resize the lists (columns) of a board.
 - Each list has a workflow status: Backlog, In progress, In review, QA, Done or Custom.
 - You can drag tasks between lists, also on touch screens.
 - **Tag folders** groups the tasks of each list into folders by their primary tag.
 
 ## Tasks
+
+![A task open on the board](../assets/guide/boards-and-tasks/tasks.png)
 
 - Each task has a type (epic, story, task or subtask), a priority from P1 to P3, an assignee and a due date.
 - A task also has an estimate, tags, a checklist, comments, links to other tasks, files, logged time and a timeframe (sprint).
@@ -27,6 +31,8 @@ A board holds lists of tasks. This page explains how boards and tasks work, and 
 - The activity log lists every change.
 
 ## Working together
+
+![Changes of other members appear on the board](../assets/guide/boards-and-tasks/working-together.png)
 
 - The changes that other members make appear on your board shortly after.
 - When an AI client is working on a task, its card shows a border, a tint and a label with text. So the state never depends on color alone.

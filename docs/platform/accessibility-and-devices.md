@@ -10,10 +10,14 @@ Synteum works on desktop computers and on phones. This page lists how the app su
 
 ## Screens and touch
 
+![The dashboard on a phone](../assets/platform/accessibility-and-devices/phone.png)
+
 - Every screen works on desktop and on phones, down to 320 pixels wide.
 - Touch targets are at least 44 pixels.
 
 ## Themes and languages
+
+![The dashboard in the dark theme](../assets/platform/accessibility-and-devices/dark.png)
 
 - Every page has a light and a dark theme.
 - Right-to-left languages get a mirrored layout.

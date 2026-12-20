@@ -10,6 +10,8 @@ Synteum shows its interface in several languages. Your own content stays as you 
 
 ## Available languages
 
+![The language picker](../assets/guide/languages/language-picker.png)
+
 Synteum is available in 43 languages (15 December 2026). Every language covers the whole interface:
 
 - English and Czech.

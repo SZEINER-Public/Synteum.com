@@ -8,6 +8,8 @@ Last updated: 2026-12-13
 
 Each project has a chat with channels, pinned messages and reactions. This page explains how the chat protects your messages.
 
+![The project chat](../assets/guide/chat/chat.png)
+
 - Every message is encrypted before it is stored.
 - You can set a chat password to lock the project chat. Each member enters it once, and Synteum remembers it for that member.
 - When the password changes, the other members enter the new one.

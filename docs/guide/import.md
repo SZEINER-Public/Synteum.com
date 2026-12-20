@@ -10,6 +10,8 @@ Import brings existing boards into Synteum. The import wizard shows what it will
 
 ## What you can import
 
+![Select Import in the rail](../assets/guide/import/import.png)
+
 - A CSV table.
 - A Trello board export.
 - A Notion export.

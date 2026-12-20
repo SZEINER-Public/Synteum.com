@@ -18,10 +18,14 @@ You can attach files to tasks, keep some files in your own Google Drive, and dec
 
 ## Google Drive
 
+![The Drive screen](../assets/guide/files-drive-and-storage/drive.png)
+
 - When you connect your own Google account in Account settings, description images and imports go to your Google Drive.
 - Synteum never changes the sharing settings of your Google Drive.
 
 ## Sharing
+
+![The Sharing tab of the settings](../assets/guide/files-drive-and-storage/sharing.png)
 
 - **Settings**, **Sharing** decides who can open task files.
 - Each level takes the access of the level above, unless it sets its own. A cap limits how open the levels below can be.

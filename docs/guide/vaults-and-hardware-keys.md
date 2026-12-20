@@ -10,6 +10,8 @@ Vaults keep passwords, tokens and other secrets with end-to-end encryption. You 
 
 ## How your secrets are protected
 
+![The Vault tab of the account](../assets/guide/vaults-and-hardware-keys/personal-vault.png)
+
 - Your vault keys are made in your browser and reach our servers only in encrypted form. Our servers store only encrypted data.
 - When a member leaves, Synteum removes their access at once.
 - Synteum refuses to delete or move a project if that would leave secrets that nobody can open.
@@ -17,9 +19,13 @@ Vaults keep passwords, tokens and other secrets with end-to-end encryption. You 
 
 ## Organize
 
+![The Vault of a project](../assets/guide/vaults-and-hardware-keys/project-vault.png)
+
 You can sort entries into sets, categories and tags.
 
 ## Hardware keys
+
+![The Token vault](../assets/guide/vaults-and-hardware-keys/token-vault.png)
 
 - You can add a security key or a Flipper Zero to confirm that you hold it.
 - A hardware key never opens a vault on its own.
