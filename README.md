@@ -44,3 +44,7 @@ These pages are in English. The wiki at [wiki.synteum.com](https://wiki.synteum.
 To report an error in a page, open an issue in this repository. To report a security problem, read [the security policy](.github/SECURITY.md).
 
 Each change to a page starts in the wiki. For this reason, we do not merge pull requests to the `docs` folder.
+
+## License
+
+The text and the screenshots in this repository are copyright 2026 SZEINER. They are licensed under the [Creative Commons Attribution 4.0 International license](LICENSE) (CC BY 4.0). You can copy and adapt them, also for commercial use, if you give credit to Synteum. The license does not give rights to the Synteum name or logo.
