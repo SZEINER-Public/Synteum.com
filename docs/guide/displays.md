@@ -35,6 +35,9 @@ Every workspace member who can see that board can open the display.
 ## Who can change a display
 
 - The creator of a display can change or delete it.
+
+  ![Edit and Delete of a display](../assets/guide/displays/opt-edit-delete.png)
+
 - Members whose role may add, rename and delete boards can also change or delete it.
 
 ## Share a link for a TV
@@ -62,6 +65,8 @@ Use a link for a TV that is not signed in.
 
 - The link works only while the board is shared with **Anyone with the link**.
 - You can revoke the link at any time with **Revoke link**. The link then stops working at once.
+
+  ![Revoke link of a display](../assets/guide/displays/opt-revoke-link.png)
 
 ## Workspace logo
 

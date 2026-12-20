@@ -47,6 +47,9 @@ Synteum works with AI in two ways. The AI assistant changes tasks inside Synteum
   ![Make read-only and Disconnect](../assets/guide/ai-assistant-and-ai-clients/opt-readonly.png)
 
 - Cards that an AI client is working on show an **AI working** label.
+
+  ![A task card with the AI working label](../assets/guide/ai-assistant-and-ai-clients/opt-ai-working.png)
+
 - The section [AI connector and API](../connector/README.md) has the details.
 
 ## Claude auto-connect

@@ -61,6 +61,9 @@ Mind Maps is a shared whiteboard for each project.
   ![Make task in the quick menu of a note](../assets/guide/mind-maps/opt-make-task.png)
 
 - You see the cursors of other members and watch their drags live.
+
+  ![The cursor of another member on the map](../assets/guide/mind-maps/opt-cursors.png)
+
 - You can download an image from the map in the size and file type that you choose.
 
   ![Download in the menu of an image](../assets/guide/mind-maps/opt-download.png)
