@@ -19,7 +19,12 @@ The theme button on every page switches between the light and the dark theme. Sy
 ![The Theme tab of the settings](../assets/guide/themes-and-branding/theme-settings.png)
 
 - In **Settings**, **Theme**, you can pick a preset or write your own CSS.
+
+  ![The presets on the Theme tab](../assets/guide/themes-and-branding/opt-presets.png)
+
 - A workspace theme applies to all its projects. A project theme changes only that project.
+
+  ![The places that a theme applies to](../assets/guide/themes-and-branding/opt-levels.png)
 
 ## Workspace logo
 
@@ -33,3 +38,5 @@ In **Settings**, **Branding**, you set the workspace logo under **Workspace mark
 
 - Colors that you pick for tags, timeframes, icons and drawings stay as you chose them in both themes. Their text stays readable.
 - Each project and board can have one of 144 icons, in a color, on a light or a black tile.
+
+  ![The icon picker of a project](../assets/guide/themes-and-branding/opt-icon-picker.png)

@@ -11,6 +11,9 @@ Every task has a key made of letters, a hyphen and a number. You use the key to 
 ![The task key on a card](../assets/guide/task-keys/task-key.png)
 
 - The letters come from the project. You set them in **Settings**, on the **Defaults** tab, under **Task key letters**.
+
+  ![The task key letters in Settings, Defaults](../assets/guide/task-keys/opt-letters.png)
+
 - A new task takes the lowest free number of its letters.
 - When a board moves to another project, its tasks take the letters of the new project.
 - Project and workspace names cannot contain emoji.

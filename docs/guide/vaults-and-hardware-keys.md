@@ -13,7 +13,13 @@ Vaults keep passwords, tokens and other secrets with end-to-end encryption. You 
 ![The Vault tab of the account](../assets/guide/vaults-and-hardware-keys/personal-vault.png)
 
 - Your vault keys are made in your browser and reach our servers only in encrypted form. Our servers store only encrypted data.
+
+  ![Create your vault on the Vault tab of the account](../assets/guide/vaults-and-hardware-keys/opt-create-vault.png)
+
 - When a member leaves, Synteum removes their access at once.
+
+  ![The Vault of a project](../assets/guide/vaults-and-hardware-keys/opt-project-vault.png)
+
 - Synteum refuses to delete or move a project if that would leave secrets that nobody can open.
 - Vault data is never copied to Google Drive.
 

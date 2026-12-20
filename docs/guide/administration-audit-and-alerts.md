@@ -19,9 +19,26 @@ Last updated: 2026-11-28
 | **Archive** | Restore archived projects. |
 | **Danger zone** | Transfer the ownership of the workspace, or delete the workspace. |
 
+![The Roles tab of Admin](../assets/guide/administration-audit-and-alerts/opt-tab-roles.png)
+
+![The Audit log tab of Admin](../assets/guide/administration-audit-and-alerts/opt-tab-audit.png)
+
+![The Data & GDPR tab of Admin](../assets/guide/administration-audit-and-alerts/opt-tab-data.png)
+
+![The Integrations tab of Admin](../assets/guide/administration-audit-and-alerts/opt-tab-integrations.png)
+
+![The Archive tab of Admin](../assets/guide/administration-audit-and-alerts/opt-tab-archive.png)
+
+![The Danger zone tab of Admin](../assets/guide/administration-audit-and-alerts/opt-tab-danger.png)
+
 ## Alerts and auto-close
 
 - You set alert rules in **Settings**, **Alert rules**. You read the alerts in **Alerts**.
+
+  ![The Alert rules tab of the settings](../assets/guide/administration-audit-and-alerts/opt-alert-rules.png)
+
+  ![The alerts in the notification panel](../assets/guide/administration-audit-and-alerts/opt-alerts-panel.png)
+
 - With **Close parent tasks automatically**, finished work closes by itself. When the last open subtask of a task moves to a done column, the task moves to Done too.
 
 ### Turn on auto-close

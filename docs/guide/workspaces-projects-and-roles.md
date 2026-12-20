@@ -25,13 +25,24 @@ A workspace holds projects, and a project holds boards. The role of a member dec
 - **Member**: works on boards.
 - **Guest**: reads what is shared with them.
 
+  ![The roles when you invite a person](../assets/guide/workspaces-projects-and-roles/opt-roles.png)
+
 ## Inviting people
 
 ![The Members screen](../assets/guide/workspaces-projects-and-roles/invite.png)
 
 - You can invite people by email, or create a join code and share it in a chat.
+
+  ![Invite people by email](../assets/guide/workspaces-projects-and-roles/opt-invite.png)
+
 - A join code works for any verified account until it expires, has no uses left, or you revoke it.
+
+  ![Join codes on the Members screen](../assets/guide/workspaces-projects-and-roles/opt-join-code.png)
+
 - When someone needs only one board, you can share that single board instead of the whole workspace. You do this in **Settings**, **People**.
+
+  ![The projects and boards that an invited person may see](../assets/guide/workspaces-projects-and-roles/opt-single-board.png)
+
 - An invited person who has a Synteum account sees the invitation in the bell.
 
 ## Moving work

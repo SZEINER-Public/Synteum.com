@@ -13,6 +13,8 @@ The **Danger zone** in **Settings**, **General** removes a project, a board or t
 - The last project and the last board of a workspace cannot be deleted.
 - In the **Danger zone**, a board that has tasks cannot be deleted. Delete it from the board itself.
 
+  ![The Danger zone of Admin](../assets/guide/delete-archive-and-account-removal/opt-danger.png)
+
 ## Delete a board that has tasks
 
 1. Open the board.
@@ -127,3 +129,5 @@ You can delete several of your workspaces in one step. You can also keep your ac
 
 - Data exports and a later erasure run in the background.
 - A later erasure waits 30 days.
+
+  ![The choices for account erasure on the Privacy tab](../assets/guide/delete-archive-and-account-removal/opt-erasure.png)

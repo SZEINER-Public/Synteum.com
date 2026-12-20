@@ -13,6 +13,9 @@ Import brings existing boards into Synteum. The import wizard shows what it will
 ![Select Import in the rail](../assets/guide/import/import.png)
 
 - A CSV table.
+
+  ![The import wizard](../assets/guide/import/opt-sources.png)
+
 - A Trello board export.
 - A Notion export.
 - A file that an AI chat prepared with our import prompt.

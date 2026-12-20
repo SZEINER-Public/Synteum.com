@@ -20,5 +20,8 @@ Synteum is available in 43 languages (15 December 2026). Every language covers t
 ## Good to know
 
 - The language picker sets your language. Arabic, Hebrew, Persian and Urdu use a right-to-left layout.
+
+  ![The dashboard in Arabic with the right-to-left layout](../assets/guide/languages/opt-rtl.png)
+
 - Your own content, such as task titles and messages, is never translated or changed.
 - The pages of the AI connector are available in every listed language.

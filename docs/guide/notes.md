@@ -12,16 +12,34 @@ Each project has notes for text that is not a task, such as plans, meeting notes
 
 - Every member of the project reads the notes. Owners, admins and members write them. Viewers only read.
 - A note uses one of three formats: **Markdown** in the GitHub style, **Plain text** or **Blocks** (headings, text, bullets and checklists).
+
+  ![The three formats of a note](../assets/guide/notes/opt-formats.png)
+
 - Type `[[` in a note to link to another note, a task or a board. **Connections** shows the links of a note, a folder or the project as a map.
+
+  ![Connections of the notes](../assets/guide/notes/opt-connections.png)
+
 - **Add to mind map** puts a note on a project mind map. The mind map shows only the title of the note.
+
+  ![Add to mind map on an open note](../assets/guide/notes/opt-add-to-map.png)
+
 - The search in the top bar finds notes by title, tag and text. It finds a locked note only by title and tag.
+
+  ![Search notes](../assets/guide/notes/opt-search.png)
+
 - A project holds up to 1000 notes and folders.
 - The buttons of an open note are icons: **Edit** (pencil), **Connections**, **Open as document**, **Copy link**, **Add to mind map** and **Set a password** (lock). Move the pointer onto an icon, or select it with the keyboard, to see its name.
 
 ## Folders and tags
 
 - Folders sort notes. A folder can hold other folders, up to 8 levels deep.
+
+  ![New folder in the notes](../assets/guide/notes/opt-folders.png)
+
 - Notes and folders have tags. A note shows the tags of its folders as dashed tags and appears under them in the tag filter.
+
+  ![Folders and tags of the notes](../assets/guide/notes/opt-tag-filter.png)
+
 - A tag uses one of the colors of the board tags. The color of a tag is the same in the whole project.
 
 To add a tag:
@@ -179,6 +197,9 @@ To read a locked note, type the password and select **Open the note**.
 AI access lets an AI client that you connected through the AI connector, such as Claude or ChatGPT, read and edit notes. It is off for every note until an owner or admin turns it on.
 
 - AI access on the project covers every note of the project. On a folder, it covers the folder and all folders and notes in it.
+
+  ![AI access for all notes of the project](../assets/guide/notes/opt-ai-tree.png)
+
 - A note in a shared folder or project shows AI access as on and locked. To stop it, turn off AI access where it was turned on.
 - The AI client reads notes and changes their title, text and tags. It also creates notes in a shared folder, or at the top level of a shared project.
 - The AI client moves a note into another shared folder, or to the top level of a shared project.
