@@ -22,7 +22,12 @@ The public Synteum website has a live demo board that you can use without an acc
 ### Save the demo board to your dashboard
 
 1. Sign in on the home page.
+
+   ![Sign in on the home page](../assets/guide/website-and-demo-board/step-1.png)
+
 2. On the demo board, select **Save to my dashboard**.
+
+   ![On the demo board, select Save to my dashboard](../assets/guide/website-and-demo-board/step-2.png)
 
 ## Privacy
 
