@@ -17,15 +17,45 @@ You sign in to Synteum with your email and password. Two-factor authentication a
 ### Turn on two-factor authentication
 
 1. Open the profile menu.
+
+   ![Open the profile menu](../assets/guide/sign-in-accounts-and-security/two-factor-step-1.png)
+
 2. Select **Your profile**.
+
+   ![Select Your profile](../assets/guide/sign-in-accounts-and-security/two-factor-step-2.png)
+
 3. Select the **Security** tab.
+
+   ![Select the Security tab](../assets/guide/sign-in-accounts-and-security/two-factor-step-3.png)
+
 4. Select **Add a device**.
+
+   ![Select Add a device](../assets/guide/sign-in-accounts-and-security/two-factor-step-4.png)
+
 5. Type a name in **Device name**.
+
+   ![Type a name in Device name](../assets/guide/sign-in-accounts-and-security/two-factor-step-5.png)
+
 6. Select **Continue**.
+
+   ![Select Continue](../assets/guide/sign-in-accounts-and-security/two-factor-step-6.png)
+
 7. Scan the QR code with an authenticator app.
+
+   ![Scan the QR code with an authenticator app](../assets/guide/sign-in-accounts-and-security/two-factor-step-7.png)
+
 8. Type the code from the app in **Six digit code**.
+
+   ![Type the code from the app in Six digit code](../assets/guide/sign-in-accounts-and-security/two-factor-step-8.png)
+
 9. Select **Verify**.
+
+   ![Select Verify](../assets/guide/sign-in-accounts-and-security/two-factor-step-9.png)
+
 10. Select **Download** to save the recovery codes file.
+
+    ![Select Download to save the recovery codes file](../assets/guide/sign-in-accounts-and-security/two-factor-step-10.png)
+
 11. Keep the recovery codes file in a safe place.
 
 > [!NOTE]
@@ -36,9 +66,20 @@ You sign in to Synteum with your email and password. Two-factor authentication a
 A trusted device skips the second step on it for 30 days.
 
 1. Sign in with your email and password.
+
+   ![Sign in with your email and password](../assets/guide/sign-in-accounts-and-security/trust-device-step-1.png)
+
 2. On the code step, tick **Remember this device for 30 days**.
+
+   ![Tick Remember this device for 30 days](../assets/guide/sign-in-accounts-and-security/trust-device-step-2.png)
+
 3. Type the code from your authenticator app.
+
+   ![Type the code from your authenticator app](../assets/guide/sign-in-accounts-and-security/trust-device-step-3.png)
+
 4. Select **Continue**.
+
+   ![Select Continue](../assets/guide/sign-in-accounts-and-security/trust-device-step-4.png)
 
 ## Several accounts
 
@@ -49,13 +90,26 @@ A trusted device skips the second step on it for 30 days.
 ### Add an account
 
 1. Open the profile menu.
+
+   ![Open the profile menu](../assets/guide/sign-in-accounts-and-security/add-account-step-1.png)
+
 2. Under **Accounts**, select **Add account**.
+
+   ![Under Accounts, select Add account](../assets/guide/sign-in-accounts-and-security/add-account-step-2.png)
+
 3. Sign in with the other account.
+
+   ![Sign in with the other account](../assets/guide/sign-in-accounts-and-security/add-account-step-3.png)
 
 ### Switch to another account
 
 1. Open the profile menu.
+
+   ![Open the profile menu](../assets/guide/sign-in-accounts-and-security/switch-account-step-1.png)
+
 2. Under **Accounts**, select the account.
+
+   ![Under Accounts, select the account](../assets/guide/sign-in-accounts-and-security/switch-account-step-2.png)
 
 ## Protection
 

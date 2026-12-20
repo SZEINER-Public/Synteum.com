@@ -18,11 +18,22 @@ Synteum works with AI in two ways. The AI assistant changes tasks inside Synteum
 ## Connect Claude or ChatGPT
 
 1. Open **MCP**.
+
+   ![Open MCP](../assets/guide/ai-assistant-and-ai-clients/connect-step-1.png)
+
 2. If an AI client is already connected, select **Connect another AI client**.
+
+   ![Select Connect another AI client](../assets/guide/ai-assistant-and-ai-clients/connect-step-2.png)
+
 3. Select **Copy link** to copy the connector link.
+
+   ![Select Copy link to copy the connector link](../assets/guide/ai-assistant-and-ai-clients/connect-step-3.png)
+
 4. In Claude or ChatGPT, add a custom connector.
 5. Paste the link into the custom connector.
 6. Sign in with your Synteum account.
+
+   ![Sign in with your Synteum account](../assets/guide/ai-assistant-and-ai-clients/connect-step-6.png)
 
 - **Connected AI clients** shows your connected clients. **Recent calls** and **AI traffic** show their calls.
 - You can disconnect a client or make it read-only at any time, with **Disconnect** or **Make read-only**.

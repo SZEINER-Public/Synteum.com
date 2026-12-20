@@ -27,7 +27,12 @@ Last updated: 2026-11-28
 ### Turn on auto-close
 
 1. Open **Settings**, then **Defaults**.
+
+   ![Open Settings, then Defaults](../assets/guide/administration-audit-and-alerts/auto-close-step-1.png)
+
 2. Under **Close parent tasks automatically**, tick each project that you want.
+
+   ![Under Close parent tasks automatically, turn on each project](../assets/guide/administration-audit-and-alerts/auto-close-step-2.png)
 
 ## Activity
 

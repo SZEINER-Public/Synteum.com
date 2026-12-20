@@ -27,9 +27,20 @@ Each project has notes for text that is not a task, such as plans, meeting notes
 To add a tag:
 
 1. Select **+** next to the tags of a note or a folder.
+
+   ![Select + next to the tags](../assets/guide/notes/tags-step-1.png)
+
 2. Type the name of the tag.
+
+   ![Type the name of the tag](../assets/guide/notes/tags-step-2.png)
+
 3. Select a color.
+
+   ![Select a color](../assets/guide/notes/tags-step-3.png)
+
 4. Select the tick.
+
+   ![Select the tick](../assets/guide/notes/tags-step-4.png)
 
 ## Hidden parts
 
@@ -42,19 +53,44 @@ The editor has three buttons that hide a part of the text:
 To hide a part of the text:
 
 1. Open the note and select **Edit**.
+
+   ![Open the note and select Edit](../assets/guide/notes/hide-step-1.png)
+
 2. Select the text.
+
+   ![Select the text](../assets/guide/notes/hide-step-2.png)
+
 3. Select **Hide from AI**, **Hide from people** or **Hide from AI and people**.
+
+   ![Select Hide from AI, Hide from people or Hide from AI and people](../assets/guide/notes/hide-step-3.png)
+
 4. Select **Save**.
+
+   ![Select Save](../assets/guide/notes/hide-step-4.png)
 
 - When an AI client changes the text, it keeps each part that is hidden from it in place.
 
 To change a part that is hidden from people:
 
 1. Open the note.
+
+   ![Open the note](../assets/guide/notes/hide-edit-step-1.png)
+
 2. Select **Edit**.
+
+   ![Select Edit](../assets/guide/notes/hide-edit-step-2.png)
+
 3. Confirm with your password, or with a two-factor code if two-factor authentication is on.
+
+   ![Confirm with your password](../assets/guide/notes/hide-edit-step-3.png)
+
 4. Change the text between `{{hide:people}}` and `{{/hide}}`.
+
+   ![Change the text between the hide markers](../assets/guide/notes/hide-edit-step-4.png)
+
 5. Select **Save**.
+
+   ![Select Save](../assets/guide/notes/hide-edit-step-5.png)
 
 - After the confirmation, the editor shows each hidden part with its marks and its text.
 - If you cancel the confirmation, the editor shows each part that is hidden from people as a numbered marker. Keep the marker to keep the hidden part, or delete the marker to remove it.
@@ -62,7 +98,12 @@ To change a part that is hidden from people:
 To show a part that is hidden from people:
 
 1. Select the black bar.
+
+   ![Select the black bar](../assets/guide/notes/reveal-step-1.png)
+
 2. Confirm with your password, or with a two-factor code if two-factor authentication is on.
+
+   ![Confirm with your password](../assets/guide/notes/reveal-step-2.png)
 
 - A short part shows in place. A longer part opens in a panel above the text. Both have a button to copy the text and a button to cover it again.
 - The text is covered again after two minutes. After 10 minutes, you confirm again.
@@ -80,13 +121,26 @@ Each folder and each note has its own link. The address in the browser changes w
 To copy the link of a note:
 
 1. Open the note.
+
+   ![Open the note](../assets/guide/notes/copy-link-step-1.png)
+
 2. Select **Copy link**.
+
+   ![Select Copy link](../assets/guide/notes/copy-link-step-2.png)
 
 To show a note as a document:
 
 1. Open the note.
+
+   ![Open the note](../assets/guide/notes/document-view-step-1.png)
+
 2. Select **Open as document**.
+
+   ![Select Open as document](../assets/guide/notes/document-view-step-2.png)
+
 3. To go back, select **Back to the notes**.
+
+   ![Select Back to the notes](../assets/guide/notes/document-view-step-3.png)
 
 ## Note passwords
 
@@ -100,9 +154,20 @@ Owners and admins can lock one note with a password. The other notes of the proj
 To lock a note:
 
 1. Open the note.
+
+   ![Open the note](../assets/guide/notes/password-step-1.png)
+
 2. Select **Set a password**.
+
+   ![Select Set a password](../assets/guide/notes/password-step-2.png)
+
 3. Type a password of 8 characters or more, two times.
+
+   ![Type a password two times](../assets/guide/notes/password-step-3.png)
+
 4. Select **Save the password**.
+
+   ![Select Save the password](../assets/guide/notes/password-step-4.png)
 
 To read a locked note, type the password and select **Open the note**.
 
@@ -125,5 +190,14 @@ AI access lets an AI client that you connected through the AI connector, such as
 To share notes with AI clients:
 
 1. Open **Notes** of the project.
+
+   ![Open Notes of the project](../assets/guide/notes/ai-access-step-1.png)
+
 2. Select **All notes** for the whole project, or select a folder or a note.
+
+   ![Select All notes for the whole project](../assets/guide/notes/ai-access-step-2.png)
+
 3. Turn on **AI access**.
+
+   ![Turn on AI access](../assets/guide/notes/ai-access-step-3.png)
+
